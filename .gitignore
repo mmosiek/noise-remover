@@ -1,0 +1,6 @@
+/target
+**/*.rs.bk
+*.pdb
+*.log
+noise-remover.ini
+rust-toolchain.toml
